@@ -1,6 +1,6 @@
 # Data Science Interview Questions 2026: 10 Free Practice Questions
 
-> 📥 **Free by email, no checkout:** [AI Engineer Interview Cheat Sheet (12 ML/LLM questions with model answers, 4-page PDF)](https://valenx.org/bonus?m=aie-cheatsheet&utm_source=github&utm_medium=readme&utm_campaign=vm1126&utm_content=data-science-interview-questions-2026). Instant download, one confirm email, unsubscribe anytime.
+> 📥 **Free ($0):** [AI Engineer Interview Cheat Sheet (12 ML/LLM questions with model answers, 4-page PDF)](https://sirjohnnymai.gumroad.com/l/ai-engineer-interview-cheat-sheet-free?utm_source=github&utm_medium=readme&utm_campaign=direct_1231&utm_content=data-science-interview-questions-2026). Leave the price at $0 and enter your email; the PDF is ready right away. You may get a few follow-up emails and can unsubscribe any time.
 
 Ten practice questions for data scientist interviews, picked from the 100-question Valenx Press Data Science Interview Question Bank. They cover the five areas DS interview loops tend to test: statistics and probability, A/B testing and experimentation, product metrics, SQL, and machine learning. They are a mix of Entry, Mid and Senior levels.
 
